@@ -1,5 +1,5 @@
 // Pages stamps this with the deployed commit. Bump it for other releases.
-const CACHE_REVISION = "1793680004";
+const CACHE_REVISION = "1796646767";
 const APP_ROOT = new URL("./", self.location.href);
 const SHELL_URL = new URL("./index.html", APP_ROOT).href;
 const SHELL_PATH = new URL(SHELL_URL).pathname;
